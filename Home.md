@@ -1,0 +1,7 @@
+FrontEnd BootCamp 15기 3팀 비동기들의 <The Callback Project> Wiki에 오신걸 환영합니다.
+
+## 프로젝트 구성원
+- 팀장 겸 PL : 소혜림
+- PM : 박한섭
+- 서기 : 박예슬
+- 발표자 : 오지아
