@@ -5,3 +5,9 @@ FrontEnd BootCamp 15기 3팀 비동기들의 <The Callback Project> Wiki에 오�
 - PM : 박한섭
 - 서기 : 박예슬
 - 발표자 : 오지아
+
+## 데일리 스크럼
+
+## 주간 스프린트 회의
+
+## 주간 스프린트 회고
